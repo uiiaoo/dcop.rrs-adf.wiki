@@ -41,3 +41,57 @@ kernel.communication.auto: rescuedcop.rescuecore2.communication.DCOPChannelCommu
 comms.channels.dcop.range: 100000 # communication range
 comms.channels.dcop.bandwidth: -1 # bandwidth, -1 = unlimited
 ```
+
+## Development
+1. Create a file for a task assignment module using any DCOP algorithm.
+```sh
+$ cd WORKING_DIR/RRS-ADF-SAMPLE
+$ mkdir -p src/dcop/module/complex
+$ touch src/dcop/module/complex/DCOPHumanDetector.java
+```
+
+2. Write the following template codes to the file:
+```java
+package dcop.module.complex;
+
+import rescuedcop.adf.module.AbstractDCOPHumanDetector;
+import rescuedcop.adf.communication.CustomMessageBundle;
+import adf.agent.info.*;
+import adf.agent.module.ModuleManager;
+import adf.agent.develop.DevelopData;
+import rescuecore2.worldmodel.EntityID;
+import rescuecore2.misc.Pair;
+
+public class DCOPHumanDetector extends AbstractDCOPHumanDetector
+{
+    public DCOPHumanDetector(
+        AgentInfo ai, WorldInfo wi, ScenarioInfo si,
+        ModuleManager mm, DevelopData dd)
+    {
+        super(ai, wi, si, mm, dd);
+    }
+
+    @Override
+    protected void registerCustomMessage(CustomMessageBundle bundle)
+    {
+    }
+
+    @Override
+    protected void initialize()
+    {
+    }
+
+    @Override
+    protected Pair<EntityID, Boolean> improveAssignment()
+    {
+        return new Pair<>(null, false);
+    }
+}
+```
+
+3. Write your codes with the following additional methods:
+
+4. Edit `config/module.cfg` like the following:
+```yaml
+TacticsAmbulanceTeam.HumanDetector : dcop.module.complex.DCOPHumanDetector
+```

@@ -37,7 +37,7 @@ All standard config directories are located at `SERVER/maps/gml/SCENARIO_NAME/co
 1. Edit `kernel.cfg` like the following:
 ```yaml
 # kernel.communication.auto: rescuecore2.standard.kernel.comms.ChannelCommunicationModel
-kernel.communication.auto: rescuedcop.rescuecore2.communication.DCOPChannelCommunicationModel 
+kernel.communication.auto: rescuedcop.rescuecore2.communication.DCOPChannelCommunicationModel  
 comms.channels.dcop.range: 100000 # communication range
 comms.channels.dcop.bandwidth: -1 # bandwidth, -1 = unlimited
 ```

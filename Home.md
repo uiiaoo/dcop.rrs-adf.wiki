@@ -34,7 +34,7 @@ $ cp rrs-adf-dcop.jar WORKING_DIR/RRS-ADF-SAMPLE/library
 **Note**: You have to configure on each config directory (that is paired with a scenario).
 All standard config directories are located at `SERVER/maps/gml/SCENARIO_NAME/config/`.
 
-1. Edit `kernel.cfg` like the following:
+1. Edit `kernel.cfg` in the directory like the following:
 ```yaml
 # kernel.communication.auto: rescuecore2.standard.kernel.comms.ChannelCommunicationModel
 kernel.communication.auto: rescuedcop.rescuecore2.communication.DCOPChannelCommunicationModel  

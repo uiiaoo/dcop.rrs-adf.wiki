@@ -91,11 +91,13 @@ public class DCOPHumanDetector extends AbstractDCOPHumanDetector
 
 3. Write your codes on the following methods with some additional methods:
     * **`Pair<EntityID, Boolean> improveAssignment()`**  
-    This method executes task assignments on behalf of the `calc()` method.
-    It is called repeatedly in a step until the second return-value is `false`, so the first return-value is handled as the performed task when the first value return-value is `true`.
+    This method executes a task assignment on behalf of the `calc()` method.
+    It is called repeatedly in each step until the second return-value is `false`, so the first return-value is handled as the assigned task when the first return-value is `true`.
     In the method, each agent can communicate with other agents on each calling with the following two methods:
-        * **`List<CommunicationMessage> receive()`** gets any messages that are received from other agents.
-        * **`void send(CommunicationMessage)`** queues a message to the send-queue.
+        * **`List<CommunicationMessage> receive()`**  
+        This method gets any messages that are received from other agents.
+        * **`void send(CommunicationMessage)`**  
+        This method queues a message to the send-queue.
 
     * **`void initialize()`**  
     This method initializes any states related to `improveAssignment()`.
@@ -103,7 +105,7 @@ public class DCOPHumanDetector extends AbstractDCOPHumanDetector
 
     * **`void registerCustomMessage(CustomMessageBundle bundle)`**  
     This method registers any new message classes inheriting `CommunicationMessage`.
-    You can use any new messages class on the communication, if you implements the message classes and write `bundle.addClass(YOUR_MESSAGE_CLASS.class)` in this method.
+    You can use any new message classes on the communication, if you implements the message classes and write `bundle.addClass(NEW_MESSAGE_CLASS.class)` in this method.
 
 4. Edit `config/module.cfg` like the following:
 ```yaml

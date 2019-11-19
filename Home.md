@@ -23,7 +23,7 @@ $ cd rrs-adf-dcop
 $ gradle build
 ```
 
-4. Put the extension on the SERVER and RRS-ADF-SAMPLE.
+4. Put the extension in the SERVER and RRS-ADF-SAMPLE.
 ```sh
 $ cd build/libs
 $ cp rrs-adf-dcop.jar WORKING_DIR/SERVER/jars

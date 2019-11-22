@@ -111,3 +111,6 @@ public class DCOPHumanDetector extends AbstractDCOPHumanDetector
 ```yaml
 TacticsAmbulanceTeam.HumanDetector : dcop.module.complex.DCOPHumanDetector
 ```
+
+## Boot
+**Note**: It is the same as the standard.

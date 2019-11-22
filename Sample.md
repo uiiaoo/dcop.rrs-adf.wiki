@@ -90,3 +90,11 @@ public class DSAMessage extends StandardMessage
     }
 }
 ```
+
+### Module Implementation
+The module is implemented by inheriting `AbstractDCOPHumanDetector`.
+In its `improveAssignment()`, the following procedure is executed:
+
+1. Send its own information, and the tasks' information that it percepted.
+2. Receive all information from other agents and merge them into its world model.
+3. Update its assignment 50 times based on DSA.

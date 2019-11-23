@@ -96,7 +96,7 @@ public class DCOPHumanDetector extends AbstractDCOPHumanDetector
     It is called repeatedly in each step during the 2nd return value is `true`.
     Each agent can communicate with other agents on each call with the following two methods in it:
         * **`List<CommunicationMessage> receive()`**  
-        This method gets any messages that are received from other agents.
+        This method gets any messages that were received from other agents.
         * **`void send(CommunicationMessage)`**  
         This method queues a message to the send-queue.
 

@@ -1,5 +1,5 @@
 ## Distributed Stochastic Algorithm (DSA)
-In this section, we describe about implementing a [DSA](https://www.aaai.org/Papers/Workshops/2002/WS-02-14/WS02-14-011.pdf) task assignment module as a sample.
+In this section, we describe about implementing a task assignment module based on [DSA](https://www.aaai.org/Papers/Workshops/2002/WS-02-14/WS02-14-011.pdf) as a sample.
 We refered to the DSA implementation of RMASBench.
 
 ### Message Implementation
@@ -26,14 +26,14 @@ public class DSAMessage extends StandardMessage
     // The bit length of the assignment.
     private static final int SIZE_ASSIGNMENT = Integer.BYTES*8;
 
-    // The constructor to create a message (1).
+    // The constructor that creates a message (1).
     public DSAMessage(
         boolean isRadio, EntityID assignment)
     {
         this(isRadio, StandardMessagePriority.NORMAL, assignment);
     }
 
-    // The constructor to create a message (2).
+    // The constructor that creates a message (2).
     public DSAMessage(
         boolean isRadio, StandardMessagePriority priority,
         EntityID assignment)
@@ -42,7 +42,7 @@ public class DSAMessage extends StandardMessage
         this.assignment = assignment;
     }
 
-    // The constructor to restore a message.
+    // The constructor that restores a message.
     public DSAMessage(
         boolean isRadio, int from, int ttl,
         BitStreamReader reader)
@@ -52,7 +52,7 @@ public class DSAMessage extends StandardMessage
         this.assignment= new EntityID(reader.getBits(SIZE_ASSIGNMENT));
     }
 
-    // The method to convert into a bit stream to send the message.
+    // The method that converts into a bit stream to send the message.
     @Override
     public BitOutputStream toBitOutputStream()
     {
@@ -73,7 +73,7 @@ public class DSAMessage extends StandardMessage
         return this.toBitOutputStream().size();
     }
 
-    // The method to convert into a string.
+    // The method that converts into a string.
     @Override
     public String getCheckKey()
     {
@@ -83,7 +83,7 @@ public class DSAMessage extends StandardMessage
         return ret;
     }
 
-    // The method to get the value of the managed parameter.
+    // The method that gets the value of the managed parameter.
     public EntityID getAssignment()
     {
         return this.assignment;

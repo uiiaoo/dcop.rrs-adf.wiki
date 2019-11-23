@@ -106,7 +106,7 @@ public class DCOPHumanDetector extends AbstractDCOPHumanDetector
 
     * **`void registerCustomMessage(CustomMessageBundle bundle)`**  
     This method registers any new message classes inheriting `CommunicationMessage`.
-    You can use them on the communication, if you implement their classes and write `bundle.addClass(NEW_MESSAGE_CLASS.class)` in it.
+    You can use them on the communication, if you implement their classes and write `bundle.addClass(MESSAGE_CLASS.class)` in it.
 
 4. Edit `config/module.cfg` like the following:
 ```yaml

@@ -92,7 +92,7 @@ public class DCOPHumanDetector extends AbstractDCOPHumanDetector
 3. Write your codes on the following methods with some additional methods:
     * **`Pair<EntityID, Boolean> improveAssignment()`**  
     This method executes a task assignment on behalf of `calc()`.
-    The 1st return value means the assigned task.
+    The 1st return value means its assignment.
     It is called repeatedly in each step during the 2nd return value is `true`.
     In it, each agent can communicate with other agents on each call with the following two methods:
         * **`List<CommunicationMessage> receive()`**  

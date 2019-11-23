@@ -5,7 +5,7 @@ We refered to the DSA implementation of RMASBench.
 ### Message Implementation
 The DSA module uses a message to inform other agents which task its agent selected.
 
-**Note**: `MessageAmbulanceTeam` can take the role, but we implement this message only for providing a sample.
+**Note**: `MessageAmbulanceTeam` can take the role, but we implement a new message only for providing a sample.
 
 The new message is implemented by inheriting `StandardMessage`.
 In this implementation, we make the message manage a task ID, in addition to the sender ID which is introduced by `StandardMessage`.

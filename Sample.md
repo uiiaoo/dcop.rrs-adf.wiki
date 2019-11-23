@@ -1,6 +1,6 @@
 ## Distributed Stochastic Algorithm (DSA)
 In this section, we describe about implementing a task assignment module based on [DSA](https://www.aaai.org/Papers/Workshops/2002/WS-02-14/WS02-14-011.pdf) as a sample.
-We refered to the DSA implementation of RMASBench.
+We referred to the DSA implementation of RMASBench.
 
 ### Message Implementation
 The DSA module uses a message to inform other agents which task its agent selected.
@@ -95,7 +95,7 @@ public class DSAMessage extends StandardMessage
 This new module is implemented by inheriting `AbstractDCOPHumanDetector`.
 In its `improveAssignment()`, the following procedure is executed:
 
-1. Send its own information, and the tasks' information that it percepted.
+1. Send its own information, and the tasks' information that it perceived.
 2. Receive all information from other agents and merge them into its world model.
 3. Update its assignment 50 times based on DSA.
 

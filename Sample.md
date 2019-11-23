@@ -92,7 +92,7 @@ public class DSAMessage extends StandardMessage
 ```
 
 ### Module Implementation
-The module is implemented by inheriting `AbstractDCOPHumanDetector`.
+This new module is implemented by inheriting `AbstractDCOPHumanDetector`.
 In its `improveAssignment()`, the following procedure is executed:
 
 1. Send its own information, and the tasks' information that it percepted.

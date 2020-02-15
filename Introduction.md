@@ -1,6 +1,6 @@
-Welcome to the RRS-ADF-DCOP wiki!
+Welcome to the DCOP.RRS-ADF wiki!
 
-RRS-ADF-DCOP is an extension of RoboCupRescue Simulation(RRS) and RRS-ADF, that provides an environment to utilize any DCOP algorithm on RRS.
+DCOP.RRS-ADF is an extension of RoboCupRescue Simulation(RRS) and RRS-ADF, that provides an environment to utilize any DCOP algorithm on RRS.
 If you need more details except for how to use, refer to [our TDP on RoboCup 2019](https://sourceforge.net/projects/roborescue/files/competitions/2019-RSL/infra/).
 
 ## Installation
@@ -14,20 +14,20 @@ If you need more details except for how to use, refer to [our TDP on RoboCup 201
 2. Download this extension from GitHub.
 ```sh
 $ cd WORKING_DIR
-$ git clone https://github.com/uiiaoo/rrs-adf-dcop.git
+$ git clone https://github.com/uiiaoo/dcop.rrs-adf.git
 ```
 
 3. Build it.
 ```sh
-$ cd rrs-adf-dcop
+$ cd dcop.rrs-adf
 $ gradle build
 ```
 
 4. Put the extension in the SERVER and RRS-ADF-SAMPLE.
 ```sh
 $ cd build/libs
-$ cp rrs-adf-dcop.jar WORKING_DIR/SERVER/jars
-$ cp rrs-adf-dcop.jar WORKING_DIR/RRS-ADF-SAMPLE/library
+$ cp dcop.rrs-adf.jar WORKING_DIR/SERVER/jars
+$ cp dcop.rrs-adf.jar WORKING_DIR/RRS-ADF-SAMPLE/library
 ```
 
 ## Configuration

@@ -1,7 +1,7 @@
 Welcome to the DCOP.RRS-ADF wiki!
 
 DCOP.RRS-ADF is an extension of RoboCupRescue Simulation(RRS) and RRS-ADF, that provides an environment to utilize any DCOP algorithm on RRS.
-If you need more details except for how to use, refer to [our TDP on RoboCup 2019](https://sourceforge.net/projects/roborescue/files/competitions/2019-RSL/infra/).
+If you need more details except for how to use, refer to [our TDP on RoboCup 2019](https://cdn.robocup.org/rsim/public/competitions/2019-RSL/info/infra/rsl19-tdp-infra-AIT-Rescue.pdf).
 
 ## Installation
 1. Install the [SERVER](https://github.com/roborescue/rcrs-server) and [RRS-ADF-SAMPLE](https://github.com/roborescue/rcrs-adf-sample) like the following file tree:
